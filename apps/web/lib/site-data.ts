@@ -91,7 +91,7 @@ export const featuredProducts = [
   },
   {
     name: "沟通翻译助手",
-    url: "https://communicate.singulay.online/",
+    url: "https://translate.twin-ai.online/",
     summary:
       "面向产品经理与工程师的沟通翻译工具，聚焦需求表达转译与语义对齐，减少跨角色协作中的误解成本。",
     highlight: "角色对齐 / 即时翻译 / 协作提效",

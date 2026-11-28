@@ -6,7 +6,7 @@ import { site } from "@/lib/site-data";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.singulay.online"),
+  metadataBase: new URL("https://singularity.twin-ai.online"),
   title: {
     default: `${site.name} | AI Agent 产品与工作流`,
     template: `%s | ${site.name}`,

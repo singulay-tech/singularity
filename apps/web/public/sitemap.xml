@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.singulay.online/</loc>
+    <loc>https://singularity.twin-ai.online/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.singulay.online/products</loc>
+    <loc>https://singularity.twin-ai.online/products</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.singulay.online/solutions</loc>
+    <loc>https://singularity.twin-ai.online/solutions</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.singulay.online/about</loc>
+    <loc>https://singularity.twin-ai.online/about</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.singulay.online/contact</loc>
+    <loc>https://singularity.twin-ai.online/contact</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
